@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>RKA DAN RAB KECAMATAN CIBADAK 2026</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 2cm;
+        }
+        body {
+            font-family: 'Times New Roman', serif;
+            font-size: 12pt;
+            line-height: 1.5;
+            margin: 0;
+            padding: 20px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 3px double #000;
+            padding-bottom: 15px;
+        }
+        .header h1 {
+            font-size: 16pt;
+            margin: 5px 0;
+            text-transform: uppercase;
+        }
+        .header h2 {
+            font-size: 14pt;
+            margin: 5px 0;
+            font-weight: normal;
+        }
+        .section {
+            margin: 25px 0;
+            page-break-inside: avoid;
+        }
+        .section-title {
+            font-size: 13pt;
+            font-weight: bold;
+            margin-bottom: 15px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #000;
+        }
+        .subsection-title {
+            font-size: 12pt;
+            font-weight: bold;
+            margin: 20px 0 10px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            page-break-inside: avoid;
+        }
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #f2f2f2;
+            font-weight: bold;
+            text-align: center;
+        }
+        .table-header {
+            background-color: #e8e8e8;
+            font-weight: bold;
+        }
+        .total-row {
+            font-weight: bold;
+            background-color: #f0f0f0;
+        }
+        .signature-table {
+            width: 100%;
+            margin-top: 50px;
+            border: none;
+        }
+        .signature-table td {
+            border: none;
+            padding: 20px;
+            text-align: center;
+            width: 50%;
+        }
+        .signature-space {
+            height: 80px;
+            border-bottom: 1px solid #000;
+            margin: 10px 0;
+        }
+        .page-break {
+            page-break-before: always;
+        }
+        .text-center {
+            text-align: center;
+        }
+        .text-right {
+            text-align: right;
+        }
+        .bold {
+            font-weight: bold;
+        }
+        .italic {
+            font-style: italic;
+        }
+        .indent {
+            padding-left: 20px;
+        }
+        .footer-note {
+            font-size: 10pt;
+            margin-top: 30px;
+            padding-top: 10px;
+            border-top: 1px solid #ccc;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HALAMAN UTAMA -->
+    <div class="header">
+        <h1>RENCANA KERJA DAN ANGGARAN (RKA)</h1>
+        <h2>KANTOR KECAMATAN CIBADAK</h2>
+        <h2>KABUPATEN LEBAK</h2>
+        <h2>TAHUN ANGGARAN 2026</h2>
+    </div>
+
+    <!-- BAB I: PENDAHULUAN -->
+    <div class="section">
+        <div class="section-title">BAB I: PENDAHULUAN</div>
+        
+        <div class="subsection-title">1.1. Identitas OPD</div>
+        <table>
+            <tr>
+                <th width="30%">Informasi</th>
+                <th width="70%">Keterangan</th>
+            </tr>
+            <tr>
+                <td>Nama OPD</td>
+                <td>Kantor Kecamatan Cibadak</td>
+            </tr>
+            <tr>
+                <td>Kepala OPD</td>
+                <td>[Nama Camat Cibadak]</td>
+            </tr>
+            <tr>
+                <td>Alamat</td>
+                <td>[Alamat Lengkap Kantor Kecamatan Cibadak]</td>
+            </tr>
+            <tr>
+                <td>Tahun Anggaran</td>
+                <td>2026</td>
+            </tr>
+        </table>
+
+        <div class="subsection-title">1.2. Visi dan Misi</div>
+        <p class="bold">Visi:</p>
+        <p class="indent">"Mewujudkan Kecamatan Cibadak yang Maju, Mandiri, Bermartabat, dan Berpelayanan Prima."</p>
+        
+        <p class="bold">Misi:</p>
+        <ol>
+            <li>Meningkatkan kualitas tata kelola pemerintahan kecamatan yang akuntabel dan transparan.</li>
+            <li>Memperkuat kapasitas dan kinerja pemerintahan desa.</li>
+            <li>Meningkatkan efektivitas dan aksesibilitas pelayanan publik.</li>
+            <li>Menjalin sinergi dengan seluruh pemangku kepentingan dalam pembangunan kecamatan.</li>
+        </ol>
+
+        <div class="subsection-title">1.3. Tujuan dan Sasaran</div>
+        <p class="bold">Tujuan Umum:</p>
+        <p class="indent">Terlaksananya tugas dan fungsi Kantor Kecamatan Cibadak secara efektif dan efisien dalam mendukung pembangunan daerah dan pelayanan kepada masyarakat.</p>
+        
+        <p class="bold">Sasaran Tahun 2026:</p>
+        <ol>
+            <li>Terselenggaranya administrasi perkantoran dan penunjang teknis yang lancar.</li>
+            <li>Terselenggaranya pembinaan dan fasilitasi terhadap 15 desa di wilayah kecamatan.</li>
+            <li>Tersedianya Pelayanan Administrasi Terpadu Kecamatan (PATEN) yang optimal.</li>
+            <li>Tersedianya sarana prasarana penunjang kerja yang memadai.</li>
+        </ol>
+    </div>
+
+    <!-- BAB II: PROGRAM DAN KEGIATAN UTAMA -->
+    <div class="page-break"></div>
+    <div class="section">
+        <div class="section-title">BAB II: PROGRAM DAN KEGIATAN UTAMA</div>
+        <p>Tabel berikut menguraikan Program, Kegiatan, dan Sub Kegiatan yang akan dilaksanakan beserta target kinerja dan alokasi anggarannya.</p>
+        
+        <table>
+            <tr>
+                <th width="15%">Kode</th>
+                <th width="45%">Program/Kegiatan/Sub Kegiatan</th>
+                <th width="25%">Target Kinerja</th>
+                <th width="15%">Kebutuhan Dana (Rp)</th>
+            </tr>
+            <tr class="table-header">
+                <td>1.01</td>
+                <td><strong>PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH</strong></td>
+                <td>Terlaksananya dukungan manajemen dan administrasi pemerintahan secara optimal.</td>
+                <td class="text-right">600.000.000</td>
+            </tr>
+            <tr>
+                <td>1.01.01</td>
+                <td class="indent"><em>Kegiatan:</em> Pengelolaan Administrasi Perkantoran</td>
+                <td>Terpenuhinya kebutuhan administrasi dan operasional kantor sehari-hari.</td>
+                <td class="text-right">250.000.000</td>
+            </tr>
+            <tr>
+                <td>1.01.02</td>
+                <td class="indent"><em>Kegiatan:</em> Penyediaan Jasa Komunikasi, Sumber Daya Air, dan Listrik</td>
+                <td>Terpenuhinya tagihan rutin kantor untuk mendukung kelancaran kerja.</td>
+                <td class="text-right">50.000.000</td>
+            </tr>
+            <tr class="total-row">
+                <td colspan="3"><em>Sub Total Program 1.01</em></td>
+                <td class="text-right">600.000.000</td>
+            </tr>
+            <tr class="table-header">
+                <td>1.02</td>
+                <td><strong>PROGRAM PEMBERDAYAAN MASYARAKAT DAN DESA</strong></td>
+                <td>Meningkatnya kapasitas aparatur desa dan lembaga kemasyarakatan.</td>
+                <td class="text-right">150.000.000</td>
+            </tr>
+            <tr>
+                <td>1.02.01</td>
+                <td class="indent"><em>Kegiatan:</em> Fasilitasi Penyelenggaraan Pembinaan dan Pengawasan Pemerintahan Desa</td>
+                <td>Terlaksananya pembinaan dan pengawasan pemerintahan desa di 15 desa.</td>
+                <td class="text-right">150.000.000</td>
+            </tr>
+            <tr class="total-row">
+                <td colspan="3"><em>Sub Total Program 1.02</em></td>
+                <td class="text-right">150.000.000</td>
+            </tr>
+            <tr class="table-header">
+                <td>1.03</td>
+                <td><strong>PROGRAM PENYELENGGARAAN TUGAS DAN FUNGSI KECAMATAN</strong></td>
+                <td>Terlaksananya tugas pembantuan dan pelayanan publik di Kecamatan secara efektif.</td>
+                <td class="text-right">200.000.000</td>
+            </tr>
+            <tr>
+                <td>1.03.01</td>
+                <td class="indent"><em>Kegiatan:</em> Pelaksanaan Pelayanan Administrasi Terpadu Kecamatan (PATEN)</td>
+                <td>Terselesaikannya 100% permohonan dokumen pelayanan administrasi.</td>
+                <td class="text-right">100.000.000</td>
+            </tr>
+            <tr class="total-row">
+                <td colspan="3"><em>Sub Total Program 1.03</em></td>
+                <td class="text-right">200.000.000</td>
+            </tr>
+            <tr class="total-row" style="background-color: #d9d9d9;">
+                <td colspan="3"><strong>GRAND TOTAL SELURUH PROGRAM</strong></td>
+                <td class="text-right"><strong>1.000.000.000</strong></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- BAB III: RINCIAN ANGGARAN BELANJA (RAB) -->
+    <div class="page-break"></div>
+    <div class="section">
+        <div class="section-title">BAB III: RINCIAN ANGGARAN BELANJA (RAB) PER SUB KEGIATAN</div>
+        
+        <div class="subsection-title">3.1. RAB Sub Kegiatan: Pengelolaan Administrasi Perkantoran (1.01.01)</div>
+        <p><strong>Total Alokasi: Rp 250.000.000</strong></p>
+        
+        <table>
+            <tr>
+                <th width="15%">Kode Rekening</th>
+                <th width="30%">Uraian Belanja</th>
+                <th width="15%">Jenis Belanja</th>
+                <th width="8%">Volume</th>
+                <th width="12%">Satuan</th>
+                <th width="10%">Harga Satuan (Rp)</th>
+                <th width="10%">Jumlah (Rp)</th>
+            </tr>
+            <tr class="table-header">
+                <td colspan="7"><strong>BELANJA BARANG DAN JASA</strong></td>
+            </tr>
+            <tr>
+                <td>5.2.02.01.01</td>
+                <td>Belanja Alat Tulis Kantor (ATK)</td>
+                <td>Barang Habis Pakai</td>
+                <td class="text-center">12</td>
+                <td class="text-center">Bulan</td>
+                <td class="text-right">3.000.000</td>
+                <td class="text-right">36.000.000</td>
+            </tr>
+            <tr>
+                <td>5.2.02.01.03</td>
+                <td>Belanja Bahan Cetak dan Penggandaan</td>
+                <td>Barang Habis Pakai</td>
+                <td class="text-center">1</td>
+                <td class="text-center">Paket/Tahun</td>
+                <td class="text-right">15.000.000</td>
+                <td class="text-right">15.000.000</td>
+            </tr>
+            <tr>
+                <td>5.2.03.01.01</td>
+                <td>Belanja Makanan dan Minuman Harian Pegawai</td>
+                <td>Barang Habis Pakai</td>
+                <td class="text-center">12</td>
+                <td class="text-center">Bulan</td>
+                <td class="text-right">5.000.000</td>
+                <td class="text-right">60.000.000</td>
+            </tr>
+            <tr>
+                <td>5.2.03.01.07</td>
+                <td>Belanja Perjalanan Dinas Dalam Kota</td>
+                <td>Jasa</td>
+                <td class="text-center">12</td>
+                <td class="text-center">Bulan</td>
+                <td class="text-right">6.000.000</td>
+                <td class="text-right">72.000.000</td>
+            </tr>
+            <tr>
+                <td>5.2.04.01.01</td>
+                <td>Belanja Jasa Kebersihan Kantor</td>
+                <td>Jasa</td>
+                <td class="text-center">12</td>
+                <td class="text-center">Bulan</td>
+                <td class="text-right">3.500.000</td>
+                <td class="text-right">42.000.000</td>
+            </tr>
+            <tr class="total-row">
+                <td colspan="6"><strong>Sub Total Belanja Barang dan Jasa</strong></td>
+                <td class="text-right"><strong>225.000.000</strong></td>
+            </tr>
+            <tr class="table-header">
+                <td colspan="7"><strong>BELANJA MODAL</strong></td>
+            </tr>
+            <tr>
+                <td>5.3.02.05.01</td>
+                <td>Belanja Modal Pengadaan Komputer/Laptop</td>
+                <td>Aset Tetap</td>
+                <td class="text-center">2</td>
+                <td class="text-center">Unit</td>
+                <td class="text-right">12.500.000</td>
+                <td class="text-right">25.000.000</td>
+            </tr>
+            <tr class="total-row">
+                <td colspan="6"><strong>Sub Total Belanja Modal</strong></td>
+                <td class="text-right"><strong>25.000.000</strong></td>
+            </tr>
+            <tr class="total-row" style="background-color: #d9d9d9;">
+                <td colspan="6"><strong>TOTAL SUB KEGIATAN 1.01.01</strong></td>
+                <td class="text-right"><strong>250.000.000</strong></td>
+            </tr>
+        </table>
+
+        <div class="subsection-title">3.2. RAB Sub Kegiatan: Fasilitasi Pembinaan dan Pengawasan Pemerintahan Desa (1.02.01)</div>
+        <p><strong>Total Alokasi: Rp 150.000.000</strong></p>
+        
+        <table>
+            <tr>
+                <th width="15%">Kode Rekening</th>
+                <th width="30%">Uraian Belanja</th>
+                <th width="15%">Jenis Belanja</th>
+                <th width="8%">Volume</th>
+                <th width="12%">Satuan</th>
+                <th width="10%">Harga Satuan (Rp)</th>
+                <th width="10%">Jumlah (Rp)</th>
+            </tr>
+            <tr class="table-header">
+                <td colspan="7"><strong>BELANJA BARANG DAN JASA</strong></td>
+            </tr>
+            <tr>
+                <td>5.2.02.01.07</td>
+                <td>Belanja Bahan/Materi Pembinaan</td>
+                <td>Barang Habis Pakai</td>
+                <td class="text-center">15</td>
+                <td class="text-center">Desa/Paket</td>
+                <td class="text-right">1.000.000</td>
+                <td class="text-right">15.000.000</td>
+            </tr>
+            <tr>
+                <td>5.2.03.01.01</td>
+                <td>Belanja Makanan dan Minuman Rapat/Kegiatan</td>
+                <td>Barang Habis Pakai</td>
+                <td class="text-center">15</td>
+                <td class="text-center">Kegiatan</td>
+                <td class="text-right">4.000.000</td>
+                <td class="text-right">60.000.000</td>
+            </tr>
+            <tr>
+                <td>5.2.03.01.07</td>
+                <td>Belanja Honorarium Narasumber/Moderator</td>
+                <td>Jasa</td>
+                <td class="text-center">30</td>
+                <td class="text-center">Orang/Jam</td>
+                <td class="text-right">1.500.000</td>
+                <td class="text-right">45.000.000</td>
+            </tr>
+            <tr>
+                <td>5.2.03.01.09</td>
+                <td>Belanja Sewa Gedung/Aula Pertemuan</td>
+                <td>Jasa</td>
+                <td class="text-center">5</td>
+                <td class="text-center">Kali</td>
+                <td class="text-right">6.000.000</td>
+                <td class="text-right">30.000.000</td>
+            </tr>
+            <tr class="total-row" style="background-color: #d9d9d9;">
+                <td colspan="6"><strong>TOTAL SUB KEGIATAN 1.02.01</strong></td>
+                <td class="text-right"><strong>150.000.000</strong></td>
+            </tr>
+        </table>
+        
+        <p class="italic">Catatan: RAB untuk Sub Kegiatan lain (1.01.02 dan 1.03.01) dialokasikan secara global dalam program dan akan dirinci dalam dokumen pelaksanaan.</p>
+    </div>
+
+    <!-- BAB IV: RINGKASAN ANGGARAN -->
+    <div class="page-break"></div>
+    <div class="section">
+        <div class="section-title">BAB IV: RINGKASAN ANGGARAN BELANJA</div>
+        
+        <table>
+            <tr>
+                <th width="60%">Kelompok Belanja</th>
+                <th width="20%">Jumlah Anggaran (Rp)</th>
+                <th width="20%">Keterangan</th>
+            </tr>
+            <tr>
+                <td>Belanja Pegawai (Gaji dan Tunjangan)</td>
+                <td class="text-right">[Dialokasikan Terpusat]</td>
+                <td>Dialokasikan pada program penunjang secara terpusat</td>
+            </tr>
+            <tr>
+                <td><strong>Belanja Barang dan Jasa</strong></td>
+                <td class="text-right"><strong>750.000.000</strong></td>
+                <td>Untuk operasional, kegiatan, dan fasilitasi</td>
+            </tr>
+            <tr>
+                <td><strong>Belanja Modal</strong></td>
+                <td class="text-right"><strong>250.000.000</strong></td>
+                <td>Untuk pengadaan aset tetap penunjang kerja</td>
+            </tr>
+            <tr class="total-row" style="background-color: #d9d9d9;">
+                <td><strong>TOTAL BELANJA KANTOR KECAMATAN CIBADAK</strong></td>
+                <td class="text-right"><strong>1.000.000.000</strong></td>
+                <td><strong>(Satu Miliar Rupiah)</strong></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- BAB V: PENUTUP DAN TANDA TANGAN -->
+    <div class="section">
+        <div class="section-title">BAB V: PENUTUP</div>
+        
+        <p>Rencana Kerja dan Anggaran (RKA) Tahun 2026 ini disusun sebagai pedoman dalam pelaksanaan tugas dan fungsi Kantor Kecamatan Cibadak. Anggaran yang diusulkan diharapkan dapat mendukung tercapainya seluruh target kinerja dan sasaran yang telah ditetapkan secara efektif, efisien, transparan, dan akuntabel.</p>
+        
+        <p>Disusun di: Cibadak</p>
+        <p>Pada Tanggal: [Tanggal Penyusunan]</p>
+        
+        <table class="signature-table">
+            <tr>
+                <td>
+                    <p><strong>Mengetahui,</strong></p>
+                    <p><strong>Kepala Kantor Kecamatan Cibadak</strong></p>
+                    <div class="signature-space"></div>
+                    <p><strong>( [Nama Camat] )</strong></p>
+                    <p>NIP. [NIP Camat]</p>
+                </td>
+                <td>
+                    <p><strong>Menyetujui,</strong></p>
+                    <p><strong>Penanggung Jawab Anggaran/PPTK</strong></p>
+                    <div class="signature-space"></div>
+                    <p><strong>( [Nama PPTK] )</strong></p>
+                    <p>NIP. [NIP PPTK]</p>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+   
+</body>
+</html>
